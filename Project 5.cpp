@@ -32,7 +32,7 @@ void HandleInput(std::ifstream& in, std::string fileName)
 
     std::sort(people.begin(), people.end(), sortByNumber);
 
-    inStream.close();
+    in.close();
 
 }
 
